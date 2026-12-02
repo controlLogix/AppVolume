@@ -56,3 +56,7 @@ osascript -e 'tell application "System Events" to make login item at end with pr
 | `Sources/AppVolume/AppVolumeApp.swift` | Menu-bar UI (SwiftUI `MenuBarExtra`) |
 | `Sources/AppVolume/CoreAudioHelpers.swift` | Core Audio property helpers, devices, processes, permission |
 | `build.sh`, `Info.plist` | App bundle assembly and signing |
+
+## License
+
+MIT. See [LICENSE](LICENSE).
